@@ -1,7 +1,8 @@
 clear
 clf
-v=2;
-w=5;
+
+parameters;
+
 X=linspace(-pi,pi);
 E_1=zeros(length(X),1);
 E_2=zeros(length(X),1);
